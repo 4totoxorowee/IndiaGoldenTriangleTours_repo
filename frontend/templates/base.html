@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Золотой треугольник Индии — авторские путешествия{% endblock %}</title>
+<meta name="description" content="{% block description %}Дели, Агра и Джайпур: откройте программы путешествий и пройдите маршрут день за днём.{% endblock %}">
+<link rel="canonical" href="{{ site }}{{ request.url.path }}"><meta property="og:title" content="Золотой треугольник Индии"><meta property="og:type" content="website"><meta property="og:image" content="{{ site }}/static/images/taj.webp"><meta property="og:url" content="{{ site }}{{ request.url.path }}">
+<link rel="icon" href="/static/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/fonts/manrope.css"><link rel="stylesheet" href="/static/fonts/cormorant.css"><link rel="stylesheet" href="/static/style.css?v=3">
+{% block head %}{% endblock %}</head>
+<body><header class="header"><a class="brand" href="/"><span class="brand-mark">△</span><span>ЗОЛОТОЙ ТРЕУГОЛЬНИК<small>ПУТЕШЕСТВИЯ ПО ИНДИИ</small></span></a><nav aria-label="Главное меню"><a href="/#journeys">Путешествия</a><a href="/#route">Маршрут</a><a href="/#approach">Наш подход</a><a href="/#faq">Вопросы</a></nav><a class="header-cta" href="/#journeys">Найти своё путешествие <span>↗</span></a></header>
+{% block body %}{% endblock %}
+<footer><a class="brand" href="/">△ <span>ЗОЛОТОЙ ТРЕУГОЛЬНИК<small>ТРИ ГОРОДА. ТЫСЯЧИ ИСТОРИЙ.</small></span></a><p>Индия начинается с любопытства.<br>Остальное спланируем вместе.</p><div><a href="/privacy">Конфиденциальность</a><button class="text-button" id="cookie-settings">Настройки аналитики</button><a href="/admin">Для организатора ↗</a></div><small>© {{ 2026 }} · Фотографии: <a href="/credits">источники и лицензии</a></small></footer>
+<aside class="consent" id="consent" hidden><div><strong>Сделаем путешествие по сайту лучше?</strong><p>С вашего согласия собираем обезличенные события: просмотры маршрутов и переходы к бронированию. Можно отказаться.</p></div><a href="/privacy">Подробнее</a><button id="consent-no" class="button outline">Отказаться</button><button id="consent-yes" class="button">Разрешить</button></aside>
+<script src="/static/site.js" defer></script><script src="/static/credits.js" defer></script>{% block scripts %}{% endblock %}</body></html>
